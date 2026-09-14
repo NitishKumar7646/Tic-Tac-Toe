@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101724">
+  <title>Tic Tac Toe · Play a little</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header><a class="brand" href="index.html" aria-label="Tic Tac Toe home"><span>✳</span> little games</a><span class="badge">NO. 001</span></header>
+    <section class="intro"><p class="eyebrow">A CLASSIC, WITH A LITTLE COMPETITION</p><h1>Tic. Tac. <em>Toe.</em></h1><p>Three in a row. One more round.</p></section>
+    <section class="game" aria-label="Tic Tac Toe game">
+      <div class="settings">
+        <div class="tabs" aria-label="Game mode"><button id="computer" class="selected" aria-pressed="true">vs Computer</button><button id="friend" aria-pressed="false">vs Friend</button></div>
+        <label class="difficulty">Difficulty<select id="difficulty"><option value="easy">Easy</option><option value="hard" selected>Unbeatable</option></select></label>
+      </div>
+      <div class="scores"><div class="score x"><span id="x-label">YOU / X</span><strong id="score-x">0</strong></div><div class="score"><span>DRAWS</span><strong id="score-draw">0</strong></div><div class="score o"><span id="o-label">COMPUTER / O</span><strong id="score-o">0</strong></div></div>
+      <div class="status-wrap"><span class="status-dot"></span><p id="status" role="status" aria-live="polite">Your turn — place an X</p></div>
+      <div id="board" class="board" role="group" aria-label="Game board"></div>
+      <div class="actions"><button id="new-round" class="primary">New round <span>↗</span></button><button id="reset" class="secondary">Reset scores</button></div>
+      <p class="hint">Pick a square or press 1–9. X starts every round.</p>
+    </section>
+    <footer><span class="mini-marks">× ○</span> Small game. Big rematch energy.</footer>
+  </main>
+</body>
+</html>
